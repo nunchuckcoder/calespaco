@@ -1,0 +1,14 @@
+# Ficheiros gerados pelo módulo
+*.csv
+
+# Ficheiros temporários do AutoCAD
+*.bak
+*.dwl
+*.dwl2
+*.err
+*.ac$
+*.sv$
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
